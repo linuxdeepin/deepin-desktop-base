@@ -1,3 +1,9 @@
+deepin-desktop-base (2026.12.10) unstable; urgency=medium
+
+  * update 27.0.0.
+
+ -- lichenggang <lichenggang@deepin.org>  Thu, 10 Dec 2026 10:00:00 +0800
+
 deepin-desktop-base (2026.10.28) unstable; urgency=medium
 
   * update 25.3.0.
